@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>离职交接数字化管理平台</title>
+    <link rel="icon" href='data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="%23165DFF"/><text x="32" y="41" font-size="32" text-anchor="middle" fill="white" font-family="Arial">交</text></svg>' />
+    <link rel="stylesheet" href="./styles.css?v=20260817" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="主导航">
+        <div class="brand">
+          <div class="brand-mark">交</div>
+          <div>
+            <strong>交接管理</strong>
+            <span>Handover OS</span>
+          </div>
+        </div>
+        <nav class="nav-list" id="navList"></nav>
+        <div class="sidebar-footer">
+          <div class="security-card">
+            <span class="security-dot"></span>
+            <div>
+              <strong>权限隔离已启用</strong>
+              <span>操作日志保留 3 年</span>
+            </div>
+          </div>
+        </div>
+      </aside>
+
+      <div class="main-shell">
+        <header class="topbar">
+          <div>
+            <p class="eyebrow">企业离职交接数字化管理平台</p>
+            <h1 id="pageTitle">统一工作台</h1>
+          </div>
+          <div class="topbar-actions">
+            <div class="search-box">
+              <span data-icon="search"></span>
+              <input id="globalSearch" type="search" placeholder="搜索员工、档案编号、条目" />
+            </div>
+            <select id="roleSwitch" aria-label="切换角色视角">
+              <option value="hr">HR 管理员</option>
+              <option value="manager">部门负责人</option>
+              <option value="employee">离职员工</option>
+              <option value="receiver">接收人</option>
+            </select>
+            <button class="icon-button" type="button" aria-label="通知中心">
+              <span data-icon="bell"></span>
+              <small>4</small>
+            </button>
+            <div class="user-chip">
+              <span>林</span>
+              <div>
+                <strong>林岚</strong>
+                <small id="roleName">HR 管理员</small>
+              </div>
+            </div>
+          </div>
+        </header>
+
+        <main id="viewRoot" class="content" tabindex="-1"></main>
+      </div>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <div class="modal-backdrop" id="modalBackdrop" aria-hidden="true"></div>
+    <script src="./app.js?v=20260817"></script>
+  </body>
+</html>
